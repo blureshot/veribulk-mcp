@@ -1,0 +1,14 @@
+{
+  "name": "veribulk-mcp",
+  "version": "1.0.0",
+  "description": "VeriBulk email verification MCP server: verify emails and lists from Claude, Cursor, VS Code and other MCP clients.",
+  "mcpName": "com.veribulk/email-verification",
+  "bin": { "veribulk-mcp": "bin/veribulk-mcp.js" },
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "dependencies": { "mcp-remote": "^0.17.4" },
+  "keywords": ["mcp", "model-context-protocol", "email-verification", "email-validation", "deliverability", "veribulk"],
+  "homepage": "https://veribulk.com/mcp/",
+  "repository": { "type": "git", "url": "git+https://github.com/blureshot/veribulk-mcp.git" },
+  "license": "MIT"
+}

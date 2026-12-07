@@ -1,6 +1,7 @@
 # VeriBulk MCP server
 
 [![VeriBulk MCP connector](https://glama.ai/mcp/connectors/com.veribulk/email-verification/badges/score.svg)](https://glama.ai/mcp/connectors/com.veribulk/email-verification)
+[![mcptry](https://mcptry.com/badge/com.veribulk/email-verification)](https://mcptry.com/servers/com.veribulk/email-verification)
 
 Verify email addresses and whole lists from Claude, Cursor, VS Code, OpenCode, Codex or any other MCP client. [VeriBulk](https://veribulk.com) checks syntax, DNS and MX, the SMTP mailbox, catch-all domains, disposable and role addresses, and returns a status, a reason, a 0 to 100 score and a `safe_to_send` flag.
 

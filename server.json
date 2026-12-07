@@ -3,9 +3,14 @@
   "name": "com.veribulk/email-verification",
   "title": "VeriBulk Email Verification",
   "description": "Verify emails and lists: SMTP mailbox, catch-all, disposable, role. Agents can sign up by code.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://veribulk.com/mcp/",
-  "icons": [{"src": "https://veribulk.com/static/favicon.svg", "mimeType": "image/svg+xml"}],
+  "icons": [
+    {
+      "src": "https://veribulk.com/static/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
@@ -20,5 +25,9 @@
         }
       ]
     }
-  ]
+  ],
+  "repository": {
+    "url": "https://github.com/blureshot/veribulk-mcp",
+    "source": "github"
+  }
 }
